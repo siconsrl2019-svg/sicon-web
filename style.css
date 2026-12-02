@@ -1,0 +1,2066 @@
+.group-3,
+.group-3 * {
+  box-sizing: border-box;
+}
+.group-3 {
+  height: 8900px;
+  position: relative;
+}
+.group-2 {
+  width: 1440px;
+  height: 8900px;
+  position: static;
+}
+.group-1 {
+  width: 1440px;
+  height: 8900px;
+  position: static;
+}
+.sicon-inicio-escritorio {
+  background: #eae9e2;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 1440px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: hidden;
+}
+.inicio-automatizaci-n-que-mueve-industrias {
+  background: #0b0d0c;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.navegaci-n-principal {
+  border-style: solid;
+  border-color: #3b403b;
+  border-width: 0px 0px 1px 0px;
+  padding: 0px 64px 0px 64px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 104px;
+  position: relative;
+  overflow: hidden;
+}
+.identidad-tipogr-fica {
+  display: flex;
+  flex-direction: row;
+  gap: 7px;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.marca img {
+    display: block;
+    width: 170px;
+    height: auto;
+    object-fit: contain;
+}
+.raz-n-social {
+  color: #f5b335;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  position: relative;
+}
+.especialidad {
+  color: #afb5ac;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  line-height: 150%;
+  letter-spacing: 1px;
+  font-weight: 400;
+  position: relative;
+}
+.secciones {
+  display: flex;
+  flex-direction: row;
+  gap: 34px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.enlace-de-navegaci-n {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  position: relative;
+}
+.manifiesto-de-apertura {
+  padding: 46px 64px 24px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 856px;
+  position: relative;
+  overflow: hidden;
+}
+.panorama-de-automatizaci-n {
+  flex-shrink: 0;
+  width: 1440px;
+  height: 856px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+.profundidad-de-lectura {
+  background: linear-gradient(
+    180deg,
+    rgba(11, 13, 12, 0.94) 0%,
+    rgba(11, 13, 12, 0.25) 40.00000059604645%,
+    rgba(11, 13, 12, 0) 68.00000071525574%,
+    rgba(11, 13, 12, 0.96) 100%
+  );
+  flex-shrink: 0;
+  position: absolute;
+  right: 0px;
+  left: 0px;
+  bottom: 0px;
+  top: 0px;
+}
+.identificador-de-apertura {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.disciplina {
+  color: #22E06F;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  font-weight: 400;
+  position: relative;
+}
+.origen {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 400;
+  position: relative;
+}
+.lema-principal {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 146px;
+  line-height: 94%;
+  letter-spacing: -2.5px;
+  font-weight: 600;
+  position: relative;
+  align-self: stretch;
+}
+.introducci-n-y-acciones {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 690px;
+  position: absolute;
+  left: 64px;
+  bottom: 66px;
+  overflow: hidden;
+}
+.subt-tulo {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 21px;
+  line-height: 150%;
+  font-weight: 400;
+  position: relative;
+  width: 430px;
+}
+.pr-ximos-pasos {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.acci-n {
+  background: #f5b335;
+  border-style: solid;
+  border-color: #f5b335;
+  border-width: 1px;
+  padding: 0px 20px 0px 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  height: 54px;
+  position: relative;
+  overflow: hidden;
+}
+.enlace {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  position: relative;
+}
+.direcci-n {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: relative;
+}
+.acci-n2 {
+  background: #0b0d0c;
+  border-style: solid;
+  border-color: #afb5ac;
+  border-width: 1px;
+  padding: 0px 20px 0px 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  height: 54px;
+  position: relative;
+  overflow: hidden;
+}
+.enlace2 {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  position: relative;
+}
+.direcci-n2 {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: relative;
+}
+.pie-de-panorama {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 1312px;
+  position: absolute;
+  left: 64px;
+  bottom: 20px;
+  overflow: hidden;
+}
+.naturaleza-de-la-imagen {
+  color: #afb5ac;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.4px;
+  font-weight: 400;
+  position: relative;
+}
+.invitaci-n-al-recorrido {
+  color: #f5b335;
+  text-align: right;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  position: relative;
+}
+.empresa-ingenier-a-desde-misiones {
+  background: #eae9e2;
+  padding: 96px 64px 96px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.presentaci-n {
+  display: flex;
+  flex-direction: row;
+  gap: 64px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.referencia {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 320px;
+  position: relative;
+  overflow: hidden;
+}
+.referencia-de-secci-n {
+  color: #60665f;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 11px;
+  line-height: 150%;
+  letter-spacing: 1.1px;
+  font-weight: 400;
+  text-transform: uppercase;
+  position: relative;
+  align-self: stretch;
+}
+.territorio {
+  color: #60665f;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 12px;
+  line-height: 170%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.nuestra-mirada {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.t-tulo-de-secci-n {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 88px;
+  line-height: 98%;
+  letter-spacing: -1.5px;
+  font-weight: 600;
+  position: relative;
+  align-self: stretch;
+}
+.descripci-n {
+  color: #60665f;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  line-height: 165%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.separador {
+  background: #c9ccc2;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 1px;
+  position: relative;
+}
+.trayectoria {
+  display: flex;
+  flex-direction: row;
+  gap: 64px;
+  align-items: flex-end;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.a-o-de-inicio {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 160px;
+  line-height: 80%;
+  letter-spacing: -3px;
+  font-weight: 500;
+  position: relative;
+}
+.continuidad {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.antig-edad {
+  color: #60665f;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 10px;
+  line-height: 160%;
+  letter-spacing: 1px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.alcance {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  position: relative;
+}
+.principio {
+  color: #60665f;
+  text-align: left;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 35px;
+  line-height: 110%;
+  font-weight: 500;
+  position: relative;
+  width: 360px;
+}
+.orientaci-n-qu-necesit-s-resolver {
+  background: #f5b335;
+  padding: 80px 64px 80px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.recorridos-por-necesidad {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.recorrido {
+  border-style: solid;
+  border-color: rgba(28, 33, 29, 0.31);
+  border-width: 1px 0px 0px 0px;
+  padding: 22px 0px 22px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.necesidad-y-consulta {
+  display: flex;
+  flex-direction: row;
+  gap: 48px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.necesidad {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 43px;
+  font-weight: 500;
+  position: relative;
+  width: 335px;
+}
+.alcance2 {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 150%;
+  font-weight: 400;
+  position: relative;
+  flex: 1;
+}
+.consultar {
+  color: #1c211d;
+  text-align: right;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  position: relative;
+  width: 220px;
+}
+.consulta-abierta {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  line-height: 160%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.soluciones-seis-capacidades {
+  background: #eae9e2;
+  padding: 104px 64px 104px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.apertura-de-servicios {
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  align-items: flex-end;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.t-tulo {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 780px;
+  position: relative;
+  overflow: hidden;
+}
+.introducci-n {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.ndice-de-servicios {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.servicio {
+  border-style: solid;
+  border-color: #c9ccc2;
+  border-width: 1px 0px 0px 0px;
+  padding: 30px 0px 30px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.detalle-del-servicio {
+  display: flex;
+  flex-direction: row;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.referencia2 {
+  color: #60665f;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  position: relative;
+  width: 64px;
+}
+.servicio2 {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 39px;
+  line-height: 105%;
+  font-weight: 500;
+  position: relative;
+  width: 350px;
+}
+.alcance3 {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.descripci-n2 {
+  color: #60665f;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 165%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.especialidades {
+  color: #1c211d;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.continuar-consulta {
+  color: #60665f;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: relative;
+}
+.modernizaci-n-una-nueva-etapa {
+  background: #151716;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.panorama-mec-nico {
+  padding: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-end;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 490px;
+  position: relative;
+  overflow: hidden;
+}
+.maquinaria-y-transmisi-n {
+  flex-shrink: 0;
+  width: 1440px;
+  height: 490px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+.sombra-editorial {
+  background: linear-gradient(
+    180deg,
+    rgba(21, 23, 22, 0) 0%,
+    rgba(21, 23, 22, 0.73) 100%
+  );
+  flex-shrink: 0;
+  position: absolute;
+  right: 0px;
+  left: 0px;
+  bottom: 0px;
+  top: 0px;
+}
+.pie-de-imagen {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.tema {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 400;
+  position: relative;
+}
+.naturaleza-de-la-imagen2 {
+  color: #afb5ac;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 9px;
+  font-weight: 400;
+  position: relative;
+}
+.una-nueva-etapa-para-tu-sistema {
+  padding: 64px 64px 80px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.referencia-de-secci-n2 {
+  color: #afb5ac;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 11px;
+  line-height: 150%;
+  letter-spacing: 1.1px;
+  font-weight: 400;
+  text-transform: uppercase;
+  position: relative;
+  align-self: stretch;
+}
+.perspectiva {
+  display: flex;
+  flex-direction: row;
+  gap: 110px;
+  align-items: flex-end;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.manifiesto {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 760px;
+  position: relative;
+  overflow: hidden;
+}
+.t-tulo-de-secci-n2 {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 88px;
+  line-height: 98%;
+  letter-spacing: -1.5px;
+  font-weight: 600;
+  position: relative;
+  align-self: stretch;
+}
+.descripci-n3 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.descripci-n4 {
+  color: #afb5ac;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  line-height: 165%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.consulta {
+  color: #f5b335;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  position: relative;
+}
+.tecnolog-a-marcas-y-funciones {
+  background: linear-gradient(
+    90deg,
+    rgba(21, 23, 22, 1) 0%,
+    rgba(45, 50, 46, 1) 50%,
+    rgba(23, 26, 24, 1) 100%
+  );
+  padding: 104px 64px 104px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.introducci-n2 {
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  align-items: flex-end;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.t-tulo2 {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 820px;
+  position: relative;
+  overflow: hidden;
+}
+.contexto {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.marcas-y-capacidades {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.tecnolog-a {
+  border-style: solid;
+  border-color: #3b403b;
+  border-width: 1px 0px 0px 0px;
+  padding: 36px 0px 36px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.marca-y-alcance {
+  display: flex;
+  flex-direction: row;
+  gap: 80px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.marca2 {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 72px;
+  letter-spacing: -3px;
+  font-weight: 600;
+  position: relative;
+  width: 470px;
+}
+.aplicaci-n {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.funci-n {
+  color: #f5b335;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.6px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.equipos-y-tecnolog-as {
+  color: #afb5ac;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  line-height: 160%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.referencia3 {
+  color: #afb5ac;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: relative;
+}
+.referencia-de-marcas {
+  color: #afb5ac;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 9px;
+  line-height: 170%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.integraci-n-lenguajes-de-la-industria {
+  background: #0b0d0c;
+  padding: 96px 64px 96px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.conexi-n-de-procesos {
+  display: flex;
+  flex-direction: row;
+  gap: 140px;
+  align-items: flex-end;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.t-tulo3 {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 740px;
+  position: relative;
+  overflow: hidden;
+}
+.descripci-n5 {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.protocolos-industriales {
+  border-style: solid;
+  border-color: #f5b335;
+  border-width: 1px 0px 0px 0px;
+  padding: 26px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.protocolo {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.punto-de-conexi-n {
+  background: #f5b335;
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  position: relative;
+}
+.est-ndar-de-comunicaci-n {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 19px;
+  font-weight: 400;
+  position: relative;
+}
+.provisi-n-cada-componente-cuenta {
+  background: #eae9e2;
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.componentes-industriales {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  width: 680px;
+  height: 640px;
+  position: relative;
+  overflow: hidden;
+}
+.detalle-de-sensores-y-m-dulos {
+  flex-shrink: 0;
+  width: 680px;
+  height: 640px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  object-fit: cover;
+}
+.referencia-de-imagen {
+  background: transparent;
+  padding: 8px;
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.naturaleza-de-la-imagen3 {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 9px;
+  font-weight: 400;
+  position: relative;
+}
+.provisi-n-de-equipos {
+  padding: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: center;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.informaci-n-para-cotizar {
+  color: #60665f;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 11px;
+  line-height: 170%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.contacto-hablemos-de-tu-proyecto {
+  background: #f5b335;
+  padding: 96px 64px 96px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.invitaci-n-al-contacto {
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  align-items: flex-end;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.t-tulo4 {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 800px;
+  position: relative;
+  overflow: hidden;
+}
+.orientaci-n {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  line-height: 160%;
+  font-weight: 400;
+  position: relative;
+  flex: 1;
+}
+.directorio-de-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.contacto-por-rea {
+  border-style: solid;
+  border-color: rgba(28, 33, 29, 0.38);
+  border-width: 1px 0px 0px 0px;
+  padding: 36px 0px 36px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.datos-de-contacto {
+  display: flex;
+  flex-direction: row;
+  gap: 48px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.rea {
+  color: #1c211d;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 12px;
+  line-height: 170%;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+  text-transform: uppercase;
+  position: relative;
+  width: 270px;
+}
+.responsable {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 470px;
+  position: relative;
+  overflow: hidden;
+}
+.nombre {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 42px;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+.funci-n2 {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  line-height: 150%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.v-as-de-comunicaci-n {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.tel-fono {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 26px;
+  font-weight: 500;
+  position: relative;
+}
+.correo-electr-nico {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.acci-n3 {
+  background: #f5b335;
+  border-style: solid;
+  border-color: #1c211d;
+  border-width: 1px;
+  padding: 0px 20px 0px 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  height: 54px;
+  position: relative;
+  overflow: hidden;
+}
+.ubicaci-n {
+  border-style: solid;
+  border-color: rgba(28, 33, 29, 0.38);
+  border-width: 1px 0px 0px 0px;
+  padding: 24px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.referencia-territorial {
+  color: #1c211d;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 400;
+  position: relative;
+}
+.direcci-n3 {
+  color: #1c211d;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 21px;
+  line-height: 160%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.pie-sicon-srl {
+  background: #0b0d0c;
+  padding: 64px 64px 32px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.informaci-n-institucional {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.actividad {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  line-height: 160%;
+  font-weight: 400;
+  position: relative;
+  width: 380px;
+}
+.origen2 {
+  color: #afb5ac;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 11px;
+  line-height: 180%;
+  font-weight: 400;
+  position: relative;
+}
+.navegaci-n-de-cierre {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.enlace3 {
+  color: #afb5ac;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  position: relative;
+}
+.firma-tipogr-fica {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.sicon {
+  color: #eae9e2;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 320px;
+  line-height: 90%;
+  letter-spacing: -18px;
+  font-weight: 900;
+  position: relative;
+}
+.srl {
+  color: #f5b335;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  position: relative;
+}
+.separador2 {
+  background: #3b403b;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 1px;
+  position: relative;
+}
+.cierre-legal {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.derechos {
+  color: #afb5ac;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 9px;
+  font-weight: 400;
+  position: relative;
+}
+.regi-n {
+  color: #afb5ac;
+  text-align: left;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-size: 9px;
+  font-weight: 400;
+  position: relative;
+}
+
+html,
+body {
+  width: 100%;
+  min-width: 320px;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+}
+
+.group-3,
+.group-2,
+.group-1 {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+  position: relative;
+}
+
+.group-2,
+.group-1 {
+  overflow: hidden;
+}
+
+.sicon-inicio-escritorio {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: auto;
+  position: relative;
+  left: auto;
+  top: auto;
+  overflow: hidden;
+}
+
+.panorama-de-automatizaci-n,
+.maquinaria-y-transmisi-n {
+  width: 100%;
+  max-width: none;
+}
+
+.lema-principal {
+  font-size: clamp(76px, 10.15vw, 146px);
+}
+
+.sicon {
+  font-size: clamp(190px, 22.2vw, 320px);
+}
+
+/* Notebook y pantallas medianas */
+@media (max-width: 1199px) {
+  .navegaci-n-principal {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .secciones {
+    gap: 20px;
+  }
+
+  .manifiesto-de-apertura {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .pie-de-panorama {
+    left: 40px;
+    width: calc(100% - 80px);
+  }
+
+  .empresa-ingenier-a-desde-misiones,
+  .integraci-n-lenguajes-de-la-industria {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .orientaci-n-qu-necesit-s-resolver,
+  .soluciones-seis-capacidades,
+  .tecnolog-a-marcas-y-funciones,
+  .contacto-hablemos-de-tu-proyecto {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .pie-sicon-srl {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .t-tulo-de-secci-n,
+  .t-tulo-de-secci-n2 {
+    font-size: clamp(64px, 7.2vw, 88px);
+  }
+
+  .marca2 {
+    width: 38%;
+    font-size: clamp(48px, 5.7vw, 72px);
+  }
+
+  .introducci-n-y-acciones {
+    left: 40px;
+  }
+}
+
+/* Reorganización de columnas para evitar desbordes en notebooks */
+@media (max-width: 1050px) {
+  .presentaci-n,
+  .apertura-de-servicios,
+  .perspectiva,
+  .introducci-n2,
+  .conexi-n-de-procesos,
+  .invitaci-n-al-contacto {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  .referencia,
+  .t-tulo,
+  .t-tulo2,
+  .t-tulo3,
+  .t-tulo4,
+  .manifiesto {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .necesidad-y-consulta {
+    gap: 24px;
+  }
+
+  .necesidad {
+    width: 260px;
+    flex: 0 0 260px;
+  }
+
+  .consultar {
+    width: 170px;
+    flex: 0 0 170px;
+  }
+
+  .marca-y-alcance {
+    gap: 36px;
+  }
+
+  .marca2 {
+    width: 34%;
+  }
+
+  .provisi-n-cada-componente {
+    align-items: stretch;
+  }
+
+  .componentes-industriales {
+    width: 52%;
+    min-width: 0;
+  }
+
+  .detalle-de-sensores-y-m-dulos {
+    width: 100%;
+    height: 100%;
+  }
+
+  .provisi-n-de-equipos {
+    padding: 36px;
+  }
+
+  .datos-de-contacto {
+    gap: 28px;
+  }
+
+  .rea {
+    width: 210px;
+    flex: 0 0 210px;
+  }
+
+  .responsable {
+    width: 34%;
+    min-width: 0;
+  }
+
+  .tel-fono {
+    font-size: clamp(19px, 2.3vw, 26px);
+  }
+}
+
+/* Tablet y celular */
+@media (max-width: 760px) {
+  .navegaci-n-principal {
+    height: auto;
+    min-height: 88px;
+    padding: 20px 22px;
+    flex-wrap: wrap;
+    gap: 16px 20px;
+    overflow: visible;
+  }
+
+  .identidad-tipogr-fica {
+    align-items: baseline;
+  }
+
+  .marca {
+    font-size: 34px;
+  }
+
+  .especialidad {
+    margin-left: auto;
+    text-align: right;
+    font-size: 9px;
+  }
+
+  .secciones {
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px 16px;
+    flex-wrap: wrap;
+  }
+
+  .enlace-de-navegaci-n {
+    font-size: 12px;
+  }
+
+  .manifiesto-de-apertura {
+    height: 760px;
+    min-height: 690px;
+    padding: 28px 22px 24px;
+    gap: 24px;
+  }
+
+  .panorama-de-automatizaci-n {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .identificador-de-apertura {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .disciplina,
+  .origen {
+    font-size: 9px;
+  }
+
+  .lema-principal {
+    font-size: clamp(62px, 13.2vw, 100px);
+    line-height: 0.94;
+    letter-spacing: -1.5px;
+    overflow-wrap: anywhere;
+  }
+
+  .introducci-n-y-acciones {
+    left: 22px;
+    right: 22px;
+    bottom: 78px;
+    width: auto;
+    gap: 20px;
+  }
+
+  .subt-tulo {
+    width: 100%;
+    max-width: 440px;
+    font-size: 18px;
+  }
+
+  .pr-ximos-pasos {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .acci-n,
+  .acci-n2 {
+    min-height: 50px;
+    height: auto;
+    padding: 12px 16px;
+    gap: 12px;
+  }
+
+  .enlace,
+  .enlace2 {
+    font-size: 12px;
+  }
+
+  .pie-de-panorama {
+    left: 22px;
+    right: 22px;
+    bottom: 20px;
+    width: auto;
+    gap: 12px;
+    align-items: flex-end;
+  }
+
+  .naturaleza-de-la-imagen,
+  .invitaci-n-al-recorrido {
+    font-size: 8px;
+  }
+
+  .empresa-ingenier-a-desde-misiones,
+  .integraci-n-lenguajes-de-la-industria {
+    padding: 72px 22px;
+    gap: 36px;
+  }
+
+  .presentaci-n,
+  .trayectoria,
+  .apertura-de-servicios,
+  .perspectiva,
+  .introducci-n2,
+  .conexi-n-de-procesos,
+  .invitaci-n-al-contacto {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+  }
+
+  .referencia,
+  .nuestra-mirada,
+  .continuidad,
+  .t-tulo,
+  .introducci-n,
+  .manifiesto,
+  .descripci-n3,
+  .t-tulo2,
+  .contexto,
+  .t-tulo3,
+  .descripci-n5,
+  .t-tulo4,
+  .orientaci-n {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .t-tulo-de-secci-n,
+  .t-tulo-de-secci-n2 {
+    font-size: clamp(48px, 11.5vw, 72px);
+    line-height: 0.98;
+  }
+
+  .descripci-n,
+  .descripci-n2,
+  .descripci-n4,
+  .descripci-n5,
+  .orientaci-n {
+    font-size: 16px;
+  }
+
+  .trayectoria {
+    align-items: flex-start;
+  }
+
+  .a-o-de-inicio {
+    font-size: clamp(112px, 25vw, 160px);
+  }
+
+  .principio {
+    width: 100%;
+    font-size: 32px;
+  }
+
+  .orientaci-n-qu-necesit-s-resolver,
+  .soluciones-seis-capacidades,
+  .tecnolog-a-marcas-y-funciones,
+  .contacto-hablemos-de-tu-proyecto {
+    padding: 72px 22px;
+    gap: 32px;
+  }
+
+  .recorrido {
+    padding: 22px 0;
+  }
+
+  .necesidad-y-consulta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .necesidad,
+  .alcance2,
+  .consultar {
+    width: 100%;
+    max-width: 100%;
+    flex: initial;
+    text-align: left;
+  }
+
+  .necesidad {
+    font-size: 36px;
+  }
+
+  .consultar {
+    padding-top: 4px;
+  }
+
+  .detalle-del-servicio {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .referencia2 {
+    width: auto;
+  }
+
+  .servicio2 {
+    width: 100%;
+    font-size: 34px;
+  }
+
+  .alcance3 {
+    width: 100%;
+  }
+
+  .panorama-mec-nico {
+    height: 360px;
+    padding: 24px 22px;
+  }
+
+  .maquinaria-y-transmisi-n {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .una-nueva-etapa-para-tu-sistema {
+    padding: 52px 22px 68px;
+  }
+
+  .marca-y-alcance {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .marca2 {
+    width: 100%;
+    font-size: clamp(48px, 13vw, 72px);
+  }
+
+  .aplicaci-n {
+    width: 100%;
+  }
+
+  .provisi-n-cada-componente {
+    flex-direction: column;
+  }
+
+  .componentes-industriales {
+    width: 100%;
+    height: clamp(300px, 85vw, 520px);
+    padding: 18px;
+  }
+
+  .detalle-de-sensores-y-m-dulos {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .provisi-n-de-equipos {
+    width: 100%;
+    padding: 32px 22px;
+  }
+
+  .protocolos-industriales {
+    flex-wrap: wrap;
+    gap: 28px 36px;
+  }
+
+  .protocolo {
+    min-width: 40%;
+  }
+
+  .datos-de-contacto {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .rea,
+  .responsable,
+  .v-as-de-comunicaci-n {
+    width: 100%;
+    max-width: 100%;
+    flex: initial;
+  }
+
+  .rea {
+    font-size: 11px;
+  }
+
+  .nombre {
+    font-size: 36px;
+  }
+
+  .tel-fono {
+    font-size: 23px;
+  }
+
+  .pie-sicon-srl {
+    padding: 56px 22px 28px;
+    gap: 32px;
+  }
+
+  .informaci-n-institucional {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .actividad {
+    width: 100%;
+  }
+
+  .firma-tipogr-fica {
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px;
+  }
+
+  .sicon {
+    font-size: clamp(104px, 27vw, 190px);
+    letter-spacing: -8px;
+    line-height: 0.9;
+  }
+
+  .srl {
+    font-size: 22px;
+  }
+
+  .cierre-legal {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* Celulares angostos */
+@media (max-width: 420px) {
+  .especialidad {
+    font-size: 8px;
+  }
+
+  .secciones {
+    gap: 10px;
+  }
+
+  .enlace-de-navegaci-n {
+    font-size: 11px;
+  }
+
+  .manifiesto-de-apertura {
+    height: 740px;
+  }
+
+  .lema-principal {
+    font-size: clamp(56px, 13.5vw, 68px);
+  }
+
+  .introducci-n-y-acciones {
+    bottom: 82px;
+  }
+
+  .acci-n,
+  .acci-n2 {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .pie-de-panorama {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .protocolo {
+    min-width: 100%;
+  }
+}
